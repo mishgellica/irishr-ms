@@ -90,7 +90,7 @@ Click the green **Code** button at the top of this page → **Download ZIP** →
 
 **Option B — Clone with Git:**
 ```
-git clone https://github.com/christianj-cc/Iris-HR.git
+git clone https://github.com/mishgellica/irishr-ms.git
 ```
 
 ---
@@ -178,7 +178,7 @@ Iris-HR/
 **Christian James C. Cahilig** — c.cahilig.544797@umindanao.edu.ph  
 **Karylle Mish T. Gellica** — k.gellica.544337@umindanao.edu.ph
 
-BS Computer Science, University of Mindanao — CST14 Final Project, March 2026
+BS Computer Science, University of Mindanao — Final Project, March 2026
 
 ---
 
